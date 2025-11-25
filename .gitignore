@@ -1,0 +1,19 @@
+# Abaikan virtual environment
+venv/
+.env
+__pycache__/
+*.pyc
+
+# Abaikan file log & gambar hasil generate
+logs/
+*.log
+current_annotated.png
+optical_flow_vectors.png
+flow_confidence_map.png
+predicted_annotated_*.png
+rainfall_prediction_*.json
+rainfall_prediction_*.xlsx
+
+# Abaikan folder IDE
+.vscode/
+.idea/
